@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "tag": "android-8.0.0_r1",
+  "authors": "The Android Open Source Project",
+  "license": "Apache-2.0",
+  "package": "com.example.android.apis",
+  "entry_activity": "com.example.android.apis.ApiDemos",
+  "min_sdk": 23,
+  "target_sdk": 23,
+  "build_tools": "35.0.0",
+  "inputs": {
+    "api-demos.tar.gz": {
+      "url": "https://android.googlesource.com/platform/development/+archive/307bdf9ff78bb09eb7e5dfceac82a94636831aea/samples/ApiDemos.tar.gz",
+      "tree_sha256": "cf82ff7a20d3b102759786a5ce8764630e026a44484b0b4e91224e319017d10f"
+    },
+    "telephony-mms.tar.gz": {
+      "url": "https://android.googlesource.com/platform/frameworks/opt/telephony/+archive/d9d9399df1eb6089fbebe0ec03261e74ff57de7c/src/java/com/google/android/mms.tar.gz",
+      "tree_sha256": "aa0de862c7c4786a611f77436ed58ad464585bd5f528e649eee25bd0b1056a73"
+    },
+    "android.jar": {
+      "url": "https://android.googlesource.com/platform/prebuilts/sdk/+/97b4cb95e04a1691ace7dce93d6a66c48041ca9a/26/android.jar?format=TEXT",
+      "encoding": "base64",
+      "sha256": "c26b27a6609ce2ad580481ce1cb3b963f3e2d4396c29b59e374bb732276fb2a9"
+    },
+    "android-support-annotations.jar": {
+      "url": "https://android.googlesource.com/platform/prebuilts/sdk/+/97b4cb95e04a1691ace7dce93d6a66c48041ca9a/current/support/annotations/android-support-annotations.jar?format=TEXT",
+      "encoding": "base64",
+      "sha256": "a70c4b6ea64a798c9a4aa10e87aa50492fd734b3305c1dc6d740701b51aa1631"
+    },
+    "android-support-compat.jar": {
+      "url": "https://android.googlesource.com/platform/prebuilts/sdk/+/97b4cb95e04a1691ace7dce93d6a66c48041ca9a/current/support/compat/libs/android-support-compat.jar?format=TEXT",
+      "encoding": "base64",
+      "sha256": "f535e5266d01751b699b3683cd96b42d2a0dd3175c503457c6050ef676785701"
+    },
+    "android-support-core-ui.jar": {
+      "url": "https://android.googlesource.com/platform/prebuilts/sdk/+/97b4cb95e04a1691ace7dce93d6a66c48041ca9a/current/support/core-ui/android-support-core-ui.jar?format=TEXT",
+      "encoding": "base64",
+      "sha256": "32eb78fdb83b9dac49f0c1de3e5a87a9ed56e29598ed9cadf74b82fb8eaaa97e"
+    },
+    "android-support-core-utils.jar": {
+      "url": "https://android.googlesource.com/platform/prebuilts/sdk/+/97b4cb95e04a1691ace7dce93d6a66c48041ca9a/current/support/core-utils/android-support-core-utils.jar?format=TEXT",
+      "encoding": "base64",
+      "sha256": "7ef99440c006b2420f67adb4a19b4be81ce5852fe96a9d8a4538dd1b02a5efe7"
+    },
+    "android-support-fragment.jar": {
+      "url": "https://android.googlesource.com/platform/prebuilts/sdk/+/97b4cb95e04a1691ace7dce93d6a66c48041ca9a/current/support/fragment/android-support-fragment.jar?format=TEXT",
+      "encoding": "base64",
+      "sha256": "4b1089d3044d3968eff78cf21847d639b6ee78307a569d45336f80cd88d3cb7b"
+    },
+    "android-support-media-compat.jar": {
+      "url": "https://android.googlesource.com/platform/prebuilts/sdk/+/97b4cb95e04a1691ace7dce93d6a66c48041ca9a/current/support/media-compat/android-support-media-compat.jar?format=TEXT",
+      "encoding": "base64",
+      "sha256": "2aa56b79b906aea433be848a990756380a2a0cb8fcef932a8746fddf93c28d02"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-30",
+  "androswitch_checkpoint": "2cd6ac2126f8afa827e74217e88d1e6225014f14",
+  "rustydroid_shipping_pin": "33e76456643e157458d97087d2626045498725db",
+  "rustydroid_reviewed_head": "02ff8a395c3b2959b40a67a1a0f74e2aa8a64633",
+  "upstream_new_commits": 231,
+  "upstream_changed_paths": 360,
+  "dry_merge_conflicted_paths": 37,
+  "upstream_merged_in_this_review": false,
+  "runtime_source_commit": "5d12467e573f38419e3ced627ec3f3cf9be4dd5d",
+  "nro_sha256": "0ee266432eddc85762080464ee2624ce742056f7c8ba946dc75a45daab32f908",
+  "fixture_build": {
+    "schema_version": 1,
+    "source_lock": "fixtures/m9/aosp-api-demos.lock.json",
+    "source_lock_sha256": "bda1f2419cc6ba8136d46fbb032b653778451c863955aab5dfeaf53a5b4c0571",
+    "build_script_sha256": "2427c06c1e7d3ab746f451fffadc2fc93c29cad7385dbf10415cee3022c02c39",
+    "source_modifications": false,
+    "build_tools": "35.0.0",
+    "javac": "javac 21.0.12.1",
+    "compile_sdk": 26,
+    "package": "com.example.android.apis",
+    "entry_activity": "com.example.android.apis.ApiDemos",
+    "min_sdk": 23,
+    "target_sdk": 23,
+    "source_java_files": 445,
+    "apk_bytes": 5215910,
+    "apk_sha256": "ea3e93e9ccc29738960f4961c758af34c6696cb7d7b78702ee8f63dc52fc14f9",
+    "dex_sha256": {
+      "classes.dex": "dde6e3c3da9e69eaaebb44c744a319e09c1caaf5932023ac80fdaa7a1a570d8a"
+    },
+    "signature_verification": [
+      "Verifies",
+      "Verified using v1 scheme (JAR signing): true",
+      "Verified using v2 scheme (APK Signature Scheme v2): true",
+      "Verified using v3 scheme (APK Signature Scheme v3): true",
+      "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+      "Verified using v4 scheme (APK Signature Scheme v4): false",
+      "Verified for SourceStamp: false",
+      "Number of signers: 1",
+      "Signer #1 certificate DN: CN=AndroSwitch API Demos Test Only",
+      "Signer #1 certificate SHA-256 digest: 0bd294a3a680bdda3d48c1a99d30835249d7c43e789e7d019e944e9d535c9754",
+      "Signer #1 certificate SHA-1 digest: 4545235583be4cae2bb873ae7780fd208c159631",
+      "Signer #1 certificate MD5 digest: 3cd5bc7803078ae3c712ac4dad73b160",
+      "Signer #1 key algorithm: RSA",
+      "Signer #1 key size (bits): 2048",
+      "Signer #1 public key SHA-256 digest: a979dc3b13f4c0e54b2fa6794654412b0e47d7b937c6361489c7fd0b4498b679",
+      "Signer #1 public key SHA-1 digest: caf9334ce6bb1396f009610af541ff8435fc972a",
+      "Signer #1 public key MD5 digest: ac68be548a62faa1f0ba8ecf9cde00ca"
+    ]
+  },
+  "fixture_primary_run": "46e3b4018b9549b1b67ab9f8de12d31d",
+  "android_reference": {
+    "status": "blocked_emulator_boot",
+    "sdk": 26,
+    "image": "system-images;android-26;default;x86_64",
+    "image_url": "https://dl.google.com/android/repository/sys-img/android/x86_64-26_r01.zip",
+    "image_sha1_verified": "432f149c048bffce7f9de526ec65b336daf7a0a3",
+    "emulator": "36.3.10.0 (build_id 14472402)",
+    "apk_execution_attempted": false,
+    "attempts": [
+      {
+        "acceleration": "WHPX",
+        "boot_deadline_seconds": 105,
+        "local_log": "local-artifacts/m9/aosp-api-demos/android26-reference/reference-emulator.log",
+        "local_log_sha256": "1d8e0a789013afdccea1c15647fa3923b0ca1c765d8112883f81dc08582f2a17"
+      },
+      {
+        "acceleration": "disabled",
+        "boot_deadline_seconds": 55,
+        "local_log": "local-artifacts/m9/aosp-api-demos/android26-reference/reference-emulator-software.log",
+        "local_log_sha256": "1424f4ca47d0fe9611bd5b63a1b6959527541f75dade3b500c0e0b3d6e177a94"
+      }
+    ]
+  },
+  "physical_switch": "not_run",
+  "emulator": {
+    "version": "1.3.3+e2143d4",
+    "sha256": "cf03a8da21588166082735c0427413fe791032b84cba77919f38f5652218997c",
+    "frontend": "headless_sdl2",
+    "diagnostic_build": true
+  },
+  "runs": [
+    {
+      "session_id": "2aa7e088f90844819aa76ca1cd51cd3e",
+      "apk_sha256": "c11872c15dfe47dc574a0183b8c4de7a9bc8f97ecd10855e566b6200acbc3d7d",
+      "apk_bytes": 5215912,
+      "installed_identity_matches": true,
+      "returned_to_launcher": true,
+      "sd_original_restore": "restored",
+      "runtime_status": "failed",
+      "first_frame": false,
+      "error": "NOT_FOUND [rd-vm]: método Ljava/text/Collator;->getInstance()Ljava/text/Collator; não resolvido [pc 0x3: Insn { opcode: 113, fmt: F35c, size: 3, kind: Invoke35c { count: 0, idx: 17592, regs: [0, 0, 0, 0, 0] } }]\n  at Lcom/example/android/apis/ApiDemos$1;-><init>()V\n  at Lcom/example/android/apis/ApiDemos;-><clinit>()V — a classe pode depender de plataforma fora do escopo M2",
+      "raw_local_evidence": {
+        "verification": "local-artifacts/m9/external-runs/2aa7e088f90844819aa76ca1cd51cd3e/verification.json",
+        "verification_sha256": "ef7be8d38c1f978bbc924cad0144d08d905e55dae33c85aa6704002ad07679b9",
+        "session_report": "local-artifacts/m9/external-runs/2aa7e088f90844819aa76ca1cd51cd3e/sessions/2aa7e088f90844819aa76ca1cd51cd3e-1/session-report.json",
+        "session_report_sha256": "28ab9ad08f510727435a87674bfbbf418b1103acae963076ce96d9b983c0a764"
+      }
+    },
+    {
+      "session_id": "46e3b4018b9549b1b67ab9f8de12d31d",
+      "apk_sha256": "ea3e93e9ccc29738960f4961c758af34c6696cb7d7b78702ee8f63dc52fc14f9",
+      "apk_bytes": 5215910,
+      "installed_identity_matches": true,
+      "returned_to_launcher": true,
+      "sd_original_restore": "restored",
+      "runtime_status": "failed",
+      "first_frame": false,
+      "error": "NOT_FOUND [rd-vm]: método Ljava/text/Collator;->getInstance()Ljava/text/Collator; não resolvido [pc 0x3: Insn { opcode: 113, fmt: F35c, size: 3, kind: Invoke35c { count: 0, idx: 17592, regs: [0, 0, 0, 0, 0] } }]\n  at Lcom/example/android/apis/ApiDemos$1;-><init>()V\n  at Lcom/example/android/apis/ApiDemos;-><clinit>()V — a classe pode depender de plataforma fora do escopo M2",
+      "raw_local_evidence": {
+        "verification": "local-artifacts/m9/external-runs/46e3b4018b9549b1b67ab9f8de12d31d/verification.json",
+        "verification_sha256": "c3c4f75bdb24d106fb4792856241d644bc9ee7b035a92bde593c14f3f477c9b9",
+        "session_report": "local-artifacts/m9/external-runs/46e3b4018b9549b1b67ab9f8de12d31d/sessions/46e3b4018b9549b1b67ab9f8de12d31d-1/session-report.json",
+        "session_report_sha256": "e5a4e79e221b65a052dddd9493ec6677b5ebbde3735ac9c4cdfcd79381895abc"
+      }
+    }
+  ]
+}

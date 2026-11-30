@@ -19,6 +19,8 @@ original tests. The [full source audit](docs/UPSTREAM_PORTING.md) tracks all
 from the device build. **Horizon behavior parity is not yet 1:1 with upstream.**
 See the [2 November integration record](docs/UPSTREAM_SYNC_20261102.md) for
 the latest merge decisions, new original tests and remaining gaps.
+The [30 November upstream review and AOSP API Demos baseline](docs/AOSP_API_DEMOS.md)
+tracks the newer RustyDroid revision and the original sample's startup blocker.
 The isolated `as-vm` package compiles the original RustyDroid source directly,
 so desktop Cargo features cannot switch the runner to desktop VM state.
 The device build now uses the real Rust standard library through a pinned
